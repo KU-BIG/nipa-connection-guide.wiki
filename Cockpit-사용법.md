@@ -48,8 +48,8 @@ $ sudo adduser [First name].[Last name] --force-badname
 ```
 
 
-id : [First name].[Last name]
-pw : Kub1gkorea!
+id : [First name].[Last name]    
+pw : Kub1gkorea!   
 - 생성후 Sever Administrator 꼭 체크!
 
 
