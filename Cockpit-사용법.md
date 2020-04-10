@@ -48,7 +48,9 @@ $ sudo adduser [First name].[Last name] --force-badname
 ```
 
 
-
+id : [First name].[Last name]
+pw : Kub1gkorea!
+- 생성후 Sever Administrator 꼭 체크!
 
 
 2) 사용자별 폴더 생성 : 접속시 여기로 리다이렉트됨]
