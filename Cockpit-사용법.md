@@ -65,3 +65,24 @@ $ sudo mkdir [First name].[Last name]
 ```
 $ sudo usermod -aG sudo [id]
 ```
+
+---
+# cockpit 접속시 주의사항
+
+cockpit 초기 로그인 할 때  'Reuse my password for privileged tasks' 체크박스에 체크필수   
+
+cockpit 초기 로그인 할 때  'Reuse my password for privileged tasks' 체크박스에 체크를 하지 않으면 account를 managing할 때 아래와 같은 문구가 뜬다.
+
+```
+Not permitted to perform this action
+```
+
+가 뜨는 경우가 있다.
+
+이럴 때는 cockpit에 다시 접속해서 재로그인 필요.
+재로그인 시 'Reuse my password for privileged tasks' 체크박스에 체크를 하면 정상적으로 접속가능.
+
+로그인시 체크박스에 체크를 하지 않으면 unprivileged interface를 갖게 되는듯. 체크문구의 뜻을 약간 모호하게 해놓은것 같다
+
+참고:
+https://github.com/cockpit-project/cockpit/issues/9352
