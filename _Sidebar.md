@@ -1,0 +1,1 @@
+* [Admin's Guide](https://github.com/KU-BIG/KUBIG_Wiki/administrator)
