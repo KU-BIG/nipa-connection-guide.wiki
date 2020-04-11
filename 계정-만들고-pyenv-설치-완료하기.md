@@ -7,6 +7,8 @@ $ sudo adduser [username]
 $ sudo useradd -m -G sudo [username]
 pw: Kub1gkorea!
 ```
+Enter the new value, or press ENTER for the default: default 값으로 놓기   
+
 
 2) 새로 생성한 계정으로 변경
 ```
