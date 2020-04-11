@@ -3,7 +3,7 @@
 1) 계정생성     
 계정 만들기   
 ```
-$ sudo adduser [username]
+$ sudo adduser --force-badname [username]
 pw: 초기값
 ```
 Enter the new value, or press ENTER for the default: default 값으로 놓기      
