@@ -1,12 +1,17 @@
 # 서버 계정 생성, pyenv 설치까지 완료하기
 
-1) 계정생성   
-아래 코드로 계정 생성하면서 server administrator 권한 부여 (sudo 커맨드 실행 가능)
+1) 계정생성     
+계정 만들기   
 ```
-$ sudo useradd -m -G sudo [username]
+$ sudo adduser [username]
 pw: Kub1gkorea!
 ```
-Enter the new value, or press ENTER for the default: default 값으로 놓기   
+Enter the new value, or press ENTER for the default: default 값으로 놓기      
+
+계정에 sudo 권한 부여
+```
+$ sudo adduser [username] sudo
+```
 
 
 2) 새로 생성한 계정으로 변경
