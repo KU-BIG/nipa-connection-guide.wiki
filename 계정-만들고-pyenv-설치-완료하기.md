@@ -4,7 +4,7 @@
 계정 만들기   
 ```
 $ sudo adduser [username]
-pw: Kub1gkorea!
+pw: 초기값
 ```
 Enter the new value, or press ENTER for the default: default 값으로 놓기      
 
