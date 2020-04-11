@@ -32,11 +32,14 @@ $ /setup.sh [username] [사용할 파이썬 버전]
 $ /setup.sh usr.test4 3.6.5
 ```
 
-kubig-venv 라는 이름으로 virtual env 실행됨   
-pyenv activate kubig-venv로 실행 가능
+4) virtualenv 실행 확인
+```
+$ export PATH="~/.pyenv/bin:$PATH"
+$ eval "$(pyenv init -)"
+$ pyenv activate kubig-venv
+```
 
-   
-**virtualenv 실행되었는지 확인하기**
+kubig-venv 라는 이름으로 virtual env 실행됨   
 
 예시
 ```
@@ -44,7 +47,17 @@ pyenv activate kubig-venv로 실행 가능
 ```
 과 같이 뜨면 성공적으로 실행된 것임
 
-4) sudo 권한 해제
+4) sudo 권한 해제   
+
+virtualenv 실행 환경에서 벗어나기
+```
+$ pyenv deactivate
+```
+
+Ctrl+D를 눌러서 [username] 계정에서 본인(admin) 계정으로 돌아가기   
+
+
+그 후 sudo 권한 해제
 ```
 sudo deluser [username] sudo
 ```
