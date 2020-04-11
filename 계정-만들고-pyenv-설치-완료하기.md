@@ -59,5 +59,5 @@ Ctrl+D를 눌러서 [username] 계정에서 본인(admin) 계정으로 돌아가
 
 그 후 sudo 권한 해제
 ```
-sudo deluser [username] sudo
+$ sudo deluser [username] sudo
 ```
