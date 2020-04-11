@@ -49,7 +49,7 @@ $ sudo adduser [First name].[Last name] --force-badname
 
 
 id : [First name].[Last name]    
-pw : Kub1gkorea!   
+pw : 초기값   
 - 생성후 Sever Administrator 꼭 체크!
 
 
