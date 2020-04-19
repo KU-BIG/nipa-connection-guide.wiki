@@ -1,0 +1,33 @@
+# Anaconda 개발환경 세팅  
+pyenv로 개발환경 세팅을 시도하였지만 cudnn, cuda, tensorflow version 충돌 문제로 conda 환경으로 변경하였습니다.   
+
+
+
+참고한 사이트: [Anaconda 설치하기](https://www.linuxhelp.com/how-to-install-python-anaconda-in-ubuntu-16-04)
+
+0. user 폴더로 가기
+```
+$ cd /home/[username]
+```
+
+1. Download the installer  
+```
+$ wget https://repo.continuum.io/archive/Anaconda3-5.0.0.1-Linux-x86_64.sh
+``` 
+
+2. run the installer   
+```
+$ sh Anaconda3-5.0.0.1-Linux-x86_64.sh
+```
+이 때 licence term accept를 하고 PATH 'yes'로 하기
+```
+Do you accept the license terms? [yes|no]
+[no] > > > 
+Please answer ' yes'  or ' no' :' 
+> > >  yes
+
+
+Do you wish the installer to prepend the Anaconda3 install location
+to PATH in your /root/.bashrc ? [yes|no]
+[no] > > >  yes
+```
