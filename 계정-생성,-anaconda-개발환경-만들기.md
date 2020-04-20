@@ -5,8 +5,9 @@ pyenv로 개발환경 세팅을 시도하였지만 cudnn, cuda, tensorflow versi
 
 참고한 사이트: [Anaconda 설치하기](https://www.linuxhelp.com/how-to-install-python-anaconda-in-ubuntu-16-04)
 
-0. user 폴더로 가기
+0. 계정생성, user 폴더로 가기
 ```
+$ sudo adduser [username]
 $ cd /home/[username]
 ```
 
