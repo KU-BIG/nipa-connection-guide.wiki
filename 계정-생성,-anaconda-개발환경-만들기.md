@@ -9,17 +9,11 @@ pyenv로 개발환경 세팅을 시도하였지만 cudnn, cuda, tensorflow versi
 ```
 $ sudo adduser --force-badname [username]
 $ cd /home/[username]
-$ sudo su [username]  
+$ sudo su [username]  // 계정 변경
 ```
 계정 미변경시 permission denied가 됩니다.    
 conda가 설치된 계정이어야만 그 계정 directory의 conda environment에 접근 가능합니다.   
-
-예시: 
-1. admin 계정이 condatest2라는 계정 생성
-2. /home/condatest2에 anaconda 설치
-3. admin 계정으로 conda 설치 시도
-를 하시면 conda를 설치하고자 하는 계정과 계정 일치가 되지 않기 때문에 에러가 발생합니다.   
-반드시 conda를 설치하길 희망하는 계정으로 변경 후 설치를 하셔야 합니다.
+반드시 conda를 설치하길 희망하는 계정으로 변경 후 설치를 하셔야 합니다.   
 
 
 1. Download the installer  
