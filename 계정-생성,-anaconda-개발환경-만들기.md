@@ -7,8 +7,9 @@ pyenv로 개발환경 세팅을 시도하였지만 cudnn, cuda, tensorflow versi
 
 0. 계정생성, user 폴더로 가기
 ```
-$ sudo adduser [username]
+$ sudo adduser --force-badname [username]
 $ cd /home/[username]
+$ sudo su [username]  //계정 미변경시 permission denied가 됩니다.
 ```
 
 1. Download the installer  
