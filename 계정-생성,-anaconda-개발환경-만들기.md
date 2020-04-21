@@ -40,9 +40,20 @@ to PATH in your /root/.bashrc ? [yes|no]
 ```
 
 ### 3. 설치 확인   
-설치 확인 원한다면 **터미널 껐다 킨 후** 다시 재접속해서 확인.    
+설치 확인 원한다면 **터미널 껐다 킨 후** 다시 재접속해서 확인. (생략 가능)  
 PATH yes로 미설정 시 conda command 인식 불가능   
 ```
 [conda 설치 계정]@[서버 이름]:~/anaconda3 $conda list
 ```
 설치된 패키지가 나열되면 성공적으로 설치 완료입니다.
+
+### 4. conda 가상환경 생성
+```
+$ conda create -n kubig-venv
+```
+
+
+### 5. 가상환경 진입
+```
+>>> source activate kubig-venv
+```
