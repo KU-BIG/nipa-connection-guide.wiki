@@ -1,6 +1,3 @@
-## NIPA server
-
-- [NIPA server 소개](https://ai-korea.kr/hpc/selectHpc.do)
 
 ### 서버 스펙
 
