@@ -1,6 +1,9 @@
-## Windows
+## 0. 계정 관련   
+아래의 [username], [ip], [port]느 본 가이드에 포함되어 있지 않으며, 개별적으로 공지될 예정입니다.
 
-### 1. Windows10
+## 1. Windows
+
+### 1-1. Windows10
 - Window10의 경우 Window OpenSSH Client 사용
 - [Window OpenSSH Client 사용하기](https://archwin.net/402)   
 
@@ -58,7 +61,7 @@ password를 입력하시면 됩니다. (입력하는 비밀번호는 화면상�
 ![nipa_success](https://user-images.githubusercontent.com/49232148/78502609-ee030400-779c-11ea-9ee8-0369dd27f685.png)
 
 
-### 2. Other Windows Version  
+### 1-2. Other Windows Version  
 - 다른 Window 버전의 경우putty사용
 - [Putty 다운로드](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
