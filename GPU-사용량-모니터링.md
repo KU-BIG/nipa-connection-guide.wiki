@@ -4,8 +4,10 @@
 watch -n 1 -d nvidia-smi
 # cpu, ram
 htop
-```
+```   
 
+
+----
 ## 특정 GPU를 사용하고 싶을 때   
 
 ```bash
