@@ -23,7 +23,7 @@ NIPA 서버 사용 가이드입니다.
 
 ----
 ## Pyenv Guide
-pyenv 사용은 권장되지 않습니다. Anaconda 계정 사용을 권장합니다.   
+pyenv 계정 사용은 권장되지 않습니다. Anaconda 계정 사용을 권장합니다.   
 - [pyenv 실행](https://github.com/KU-BIG/nipa-connection-guide/wiki/pyenv-%EC%8B%A4%ED%96%89)
 - [새로운 virtualenv 만들기](https://github.com/KU-BIG/nipa-connection-guide/wiki/%EC%83%88%EB%A1%9C%EC%9A%B4-virtualenv-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 ----
