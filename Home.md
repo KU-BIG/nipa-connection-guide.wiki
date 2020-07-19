@@ -40,7 +40,8 @@ pyenv 사용은 권장되지 않습니다. Anaconda 계정 사용을 권장합�
 - [GPU 사용량 모니터링](https://github.com/KU-BIG/nipa-connection-guide/wiki/GPU-%EC%82%AC%EC%9A%A9%EB%9F%89-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81)
 ---
 
-## 서버 관리자용 guide
+## 서버 관리자용 guide   
+서버 관리를 담당하는 서버 관리자용 가이드입니다.   
 - [Cockpit 사용법](https://github.com/KU-BIG/nipa-connection-guide/wiki/Cockpit-%EC%82%AC%EC%9A%A9%EB%B2%95)
 - [anaconda 개발환경 만들기](https://github.com/KU-BIG/nipa-connection-guide/wiki/%EA%B3%84%EC%A0%95-%EC%83%9D%EC%84%B1,-anaconda-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 - [계정 생성, pyenv 설치](https://github.com/KU-BIG/nipa-connection-guide/wiki/%EA%B3%84%EC%A0%95-%EB%A7%8C%EB%93%A4%EA%B3%A0-pyenv-%EC%84%A4%EC%B9%98-%EC%99%84%EB%A3%8C%ED%95%98%EA%B8%B0)
