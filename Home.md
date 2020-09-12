@@ -34,6 +34,7 @@ pyenv 계정 사용은 권장되지 않습니다. Anaconda 계정 사용을 권�
 - [pyenv: command not found](https://github.com/KU-BIG/nipa-connection-guide/wiki/pyenv:-command-not-found)
 - [pip install 속도가 느린 경우](https://github.com/KU-BIG/nipa-connection-guide/wiki/pip-install-%EC%86%8D%EB%8F%84%EA%B0%80-%EB%8A%90%EB%A6%B0-%EA%B2%BD%EC%9A%B0)
 - [anaconda 사용 시 tensorflow problem](https://github.com/KU-BIG/nipa-connection-guide/wiki/anaconda-%EA%B0%80%EC%83%81%ED%99%98%EA%B2%BD-%EC%82%AC%EC%9A%A9-%EC%8B%9C-jupyter%EC%97%90%EC%84%9C-tensorflow-import%EA%B0%80-%EC%95%88%EB%90%A0-%EB%95%8C)
+- [CUDA not available](https://github.com/KU-BIG/nipa-connection-guide/wiki/CUDA-not-available)
 ----
 
 ## GPU monitor
