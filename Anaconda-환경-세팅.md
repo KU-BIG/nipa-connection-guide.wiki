@@ -81,3 +81,8 @@ PATH yes로 미설정 시 conda command 인식 불가능
 ```
 설치된 패키지가 나열되면 성공적으로 설치 완료입니다.
 
+#### 5. Anaconda 업그레이드
+2.installer download에 나온 링크를 그대로 사용해 설치할 경우 older version이 설치되므로 아래 커맨드를 사용해 아나콘다를 업그레이드 해줍니다.
+```
+conda update conda
+```
