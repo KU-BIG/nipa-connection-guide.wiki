@@ -16,7 +16,7 @@ NIPA 서버 사용 가이드입니다.
 - [Password Change](https://github.com/KU-BIG/nipa-connection-guide/wiki/Password-Change)   
 ----
 
-## Anaconda Guide
+## Conda Guide
 - [About Anaconda Virtual Environments](https://github.com/KU-BIG/nipa-connection-guide/wiki/About-Anaconda-Virtual-Environemnts)
 - [Anaconda 환경 세팅](https://github.com/KU-BIG/nipa-connection-guide/wiki/Anaconda-%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85)
 - [Anaconda 사용하기](https://github.com/KU-BIG/nipa-connection-guide/wiki/Anaconda-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
