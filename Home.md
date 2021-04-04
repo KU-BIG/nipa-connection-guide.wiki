@@ -50,8 +50,8 @@ NIPA 서버 사용 가이드입니다.
 
 
 
-
-
+----
+----
 ----
 ## Pyenv Guide (권장하지 않음, conda를 사용하세요) 
 - [pyenv 실행](https://github.com/KU-BIG/nipa-connection-guide/wiki/pyenv-%EC%8B%A4%ED%96%89)
