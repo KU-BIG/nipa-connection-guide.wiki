@@ -18,7 +18,7 @@ conda가 설치된 계정이어야만 그 계정 directory의 conda environment�
 
 ### 1. Download the installer  
 ```
-$ wget https://repo.continuum.io/archive/Anaconda3-5.0.0.1-Linux-x86_64.sh
+$ wget https://repo.continuum.io/archive/Anaconda3-5.3.1-Linux-x86_64.sh
 ``` 
 
 ### 2. run the installer   
