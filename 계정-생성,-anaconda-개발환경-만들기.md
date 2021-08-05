@@ -23,7 +23,7 @@ $ wget https://repo.continuum.io/archive/Anaconda3-5.3.1-Linux-x86_64.sh
 
 ### 2. run the installer   
 ```
-$ sh Anaconda3-5.0.0.1-Linux-x86_64.sh
+$ sh Anaconda3-5.3.1-Linux-x86_64.sh
 ```
 이 때 licence term accept를 하고 **PATH 'yes'로 하기** 
 ```
